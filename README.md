@@ -5,7 +5,9 @@
 
 ## ダウンロード
 
-[v1.0.0 の教材ZIPをダウンロード](https://github.com/sunnishi/manufacturing-dx-book-materials/releases/download/v1.0.0/manufacturing_dx_code.zip)
+日報に取込状況を追加しました。見出しだけの入力や全行が不適合の入力は「集計不可」とし、終了値2を返します。有効な停止記録による稼働率0%と区別できます。理由は result.json で確認してください。
+
+[v1.0.1 の教材ZIPをダウンロード](https://github.com/sunnishi/manufacturing-dx-book-materials/releases/download/v1.0.1/manufacturing_dx_code.zip)
 
 ブラウザーからログインせずに取得できます。ZIPを展開すると `code` フォルダーがあります。`code/README.md` を開き、第3章の環境準備へ進んでください。Releases画面では **manufacturing_dx_code.zip** を選びます。自動表示される Source code のZIPとは異なります。
 
@@ -23,4 +25,4 @@ Python 3.10以降の標準ライブラリだけで動きます。追加のイン
 
 すべて架空のデータです。設備には接続しません。コードと帳票は本書の学習・社内検討・改変に利用できます。実データを sample_data に置かないでください（generate_data.py が上書きします）。書籍本文と表紙はこの配布には含まれません。
 
-SHA256SUMS.txt に教材ZIPの照合値を記載しています。
+[配布ページ](https://github.com/sunnishi/manufacturing-dx-book-materials/releases/tag/v1.0.1)の SHA256SUMS.txt で教材ZIPの照合値を確認できます。
